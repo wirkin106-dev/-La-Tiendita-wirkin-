@@ -1,0 +1,8 @@
+C.macaroni,59,0
+Carne de rex,3,26
+Pacofish,90,1
+Carne de rex,99,1
+P.aceite,73,2
+Tayota,19,0
+L.pacofish,79,0
+C.arroz,89,4
